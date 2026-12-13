@@ -23,8 +23,8 @@
  * it from the CDC control interface string "Izuki Control fw=<version>"; it is
  * also in bcdDevice. Bump it with every firmware change: x.y.Z fixes, x.Y.0
  * features, X.0.0 incompatible changes. */
-#define IZUKI_FW_VERSION "0.1.0"
-#define IZUKI_FW_BCD     0x0010 /* major<<8 | minor<<4 | patch */
+#define IZUKI_FW_VERSION "1.0.0"
+#define IZUKI_FW_BCD     0x0100 /* major<<8 | minor<<4 | patch */
 
 /* App -> dongle (Control characteristic) */
 #define CMD_HANDSHAKE        0x01
