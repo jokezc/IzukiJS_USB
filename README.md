@@ -78,5 +78,5 @@ python -m esptool --chip esp32s3 --port COMx --baud 460800 write-flash 0x0 Izuki
 
 ## 许可证
 
-- 作者自写的代码：许可证待定，确定后补在这里。
+- 作者自写的代码：MIT 许可证，见 `LICENSE`（Copyright (c) 2026 jokezc）。
 - `main/izuki_input.c`、`main/izuki_input.h`、`main/izuki_proto.h`、`main/izuki_report_map.h`：改编自 [BUGJI/IzukiJS_HID](https://github.com/BUGJI/IzukiJS_HID)，按 MIT 许可证保留原版权声明，见 `LICENSES/IzukiJS_HID-MIT.txt`。
